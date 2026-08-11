@@ -99,6 +99,7 @@ station wlan0 connect MyWiFiSSID
 Update `archinstall` script
 
 ```bash
+pacman-key --init # Sometimes required
 pacman -Sy archinstall --noconfirm
 archinstall
 ```
@@ -572,6 +573,7 @@ size = 18
 
 ```bash
 yay -S fish --needed
+mkdir -p ~/.config/fish
 touch ~/.config/fish/config.fish
 chsh -s $(which fish)
 ```
