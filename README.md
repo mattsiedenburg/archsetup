@@ -80,13 +80,13 @@ wipefs -a /dev/nvme0n1
 
 ### connect to wi-fi
 
+`archinstall` now detects, prompts, and configures a Wi-Fi connection if needed. Manually running `iwctl` is no longer strictly required.
+
 Needed if using Wi-Fi for installation.
 
 ```bash
 iwctl
 ```
-
-`archinstall` now detects, prompts, and configures a Wi-Fi connection if needed. Manually running `iwctl` is no longer strictly required.
 
 Device name is typically `wlan0`.
 
