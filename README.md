@@ -86,6 +86,8 @@ Needed if using Wi-Fi for installation.
 iwctl
 ```
 
+`archinstall` now detects, prompts, and configures a Wi-Fi connection if needed. Manually running `iwctl` is no longer strictly required.
+
 Device name is typically `wlan0`.
 
 Substitute `MyWiFiSSID` with actual SSID.
